@@ -1,0 +1,27 @@
+# ==========================================
+#  GitIgnore for Modern Assembly/C OS Fork
+# ==========================================
+
+# Block temporary compiler artifacts
+*.o
+*.obj
+*.a
+*.lib
+
+# Block compiled binaries (The final OS executables)
+*.kex
+*.bin
+*.img
+*.iso
+/tmp/
+
+# Block system files and download cache
+.DS_Store
+Thumbs.db
+*.tar.gz
+*.7z
+*.zip
+
+# Block your local developer toolchain configs
+/opt/
+/kolibrios-sdk/
